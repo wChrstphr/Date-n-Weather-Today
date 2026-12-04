@@ -1,15 +1,15 @@
  # Today's Date and Weather
     
 ## Date and Time
-December 3, 2026 📅
-00:18 (GMT-3) 🕒
+December 4, 2026 📅
+00:14 (GMT-3) 🕒
 
 ## Current Season
 Spring 🌸
 ## Weather 
-**Conditions:** Drizzle, not freezing, continuous 🌧️
-**Temperature:** 20.8°C  
-**Humidity:** 88.89043426513672%  
-**Last Updated (D/M/Y):** 03/12/2026 00:18
+**Conditions:** Clouds generally forming or developing ☁️
+**Temperature:** 15.9°C  
+**Humidity:** 89.6477279663086%  
+**Last Updated (D/M/Y):** 04/12/2026 00:14
 ##
 <div align="center">Inspired by <a href="https://github.com/leimao/What-Is-The-Date-Today">leimao's repository</a> 🌱</div>
